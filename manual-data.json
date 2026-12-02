@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-02",
   "source_note": "Auto-updated daily via GitHub Actions using FRED/OECD APIs. Only China 10Y bond yield and non-OECD core CPI (BRA, IND) require manual maintenance.",
   "policy_rates": {
     "USA": {
       "value": 3.88,
-      "date": "2026-10",
+      "date": "2026-11",
       "source": "FRED \u2013 Federal Reserve"
     },
     "DEU": {
       "value": 2.65,
-      "date": "2026-11",
+      "date": "2026-12",
       "source": "FRED \u2013 ECB Main Refinancing Rate"
     },
     "JPN": {
@@ -19,7 +19,7 @@
     },
     "FRA": {
       "value": 2.65,
-      "date": "2026-11",
+      "date": "2026-12",
       "source": "FRED \u2013 ECB Main Refinancing Rate"
     },
     "GBR": {
@@ -29,7 +29,7 @@
     },
     "ITA": {
       "value": 2.65,
-      "date": "2026-11",
+      "date": "2026-12",
       "source": "FRED \u2013 ECB Main Refinancing Rate"
     },
     "CAN": {
@@ -65,7 +65,7 @@
   },
   "bond_yields_10y": {
     "USA": {
-      "value": 4.85,
+      "value": 4.93,
       "date": "2026-11",
       "source": "FRED \u2013 US Treasury"
     },
